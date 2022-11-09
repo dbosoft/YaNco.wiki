@@ -1,4 +1,3 @@
-# SAP RFC Basics
 
 Communication between applications of different systems in the SAP environment includes connections between SAP ABAP systems as well as between SAP systems and non-SAP systems (ABAP is the internal programming language of the "classic" SAP environment. SAP Java system use other communication methods). 
 
