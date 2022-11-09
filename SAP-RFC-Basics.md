@@ -11,12 +11,14 @@ The Non-SAP System can be the RFC client, the server or both.
 SAP RFC clients connects to a SAP system with a username and logon credentials (normally a password). 
 A RFC clients calls **remote enabled ABAP functions** in the SAP system. 
 
+Official SAP functions released as remote interfaces are also ofter called BAPIs, however this name is more a reference to the concept behind the API provided by SAP. Technical all BAPIs are also remote enabled functions and there is no difference between customer created remote enabled functions and SAP created interfaces like BAPIs. 
+
 ![SAP RFC client calling ABAP function](https://help.sap.com/doc/saphelp_em92/9.2/en-US/e6/f54c38f65d44df8e1b85c543da1634/ppt_img.gif)
 
-To establish the connection a client has to specify the SAP systems application server (ashost) and application server instance number (sysnr). The RFC library then automatically derives the required port from the system instance (e.g. 3200 for instance 00).  
-For systems with multiple application servers the connection can be established by a message server (msghost) and a logon group (group). The message server will then select a application server for the client. 
+To establish the connection a client has to specify the SAP systems application server (ASHOST) and application server instance number (SYSNR). The RFC library then automatically derives the required port from the system instance (e.g. 3200 for instance 00).  
+For systems with multiple application servers the connection can be established by a message server (MSHOST) and a logon group (GROUP). The message server will then select a application server for the client. 
 
-A single SAP system contains multiple data areas (SAP "client") - something like a tenant. All clients in a system use the same code base but different data including the users. Therefore a SAP RFC client has to specify also the SAP client when login on to a SAP system. 
+A single SAP system contains multiple data areas (SAP "client") - something like a tenant. All clients in a system use the same code base but different data including the users. Therefore a SAP RFC client has to specify also the parameter CLIENT with the 3 letter client name when login on to a SAP system. 
 
 <details>
 <summary>
