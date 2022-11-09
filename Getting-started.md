@@ -17,9 +17,33 @@ A RFC clients calls **remote enabled ABAP functions** in the SAP system.
 To establish the connection a client has to specify the SAP systems application server (ashost) and application server instance number (sysnr). The RFC library then automatically derives the required port from the system instance (e.g. 3200 for instance 00).  
 For systems with multiple application servers the connection can be established by a message server (msghost) and a logon group (group). The message server will then select a application server for the client. 
 
+A single SAP system contains multiple data areas (SAP "client") - something like a tenant. All clients in a system use the same code base but different data including the users. Therefore a SAP RFC client has to specify also the SAP client when login on to a SAP system. 
+
+<details>
+<summary>
+To logon to a SAP system from a RFC client you will have to specify following settings: 
+</summary>
+
+- Application Server  
+  - Direct connection to a application server:  
+    ASHOST = &lt;HostName&gt;  
+    SYSNR = &lt;InstanceNo of ashost&gt;  
+
+  - or Message Server  
+    MSHOST = &lt;HostName&gt;  
+    SYSID = &lt;SAP System ID&gt;  
+    GROUP = &lt;Logon Group&gt;  
+
+- Logon credentials  
+  USER = &lt;username&gt;  
+  PASSWD = &lt;password of user&gt;   
+  CLIENT = &lt;SAP client&gt;  
+
+</details>  
 
 ## SAP RFC Servers
 TODO
+
 
 # SAP Netweaver RFC SDK
 
