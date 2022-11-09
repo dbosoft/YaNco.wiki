@@ -1,5 +1,5 @@
 
-Communication between applications of different systems in the SAP environment includes connections between SAP ABAP systems<sup id="a1">[1](#f1)</sup> as well as between SAP ABAP systems and non-SAP ABAP systems.
+Communication between applications of different systems in the SAP environment includes connections between SAP ABAP systems<sup name="a1">[1](#f1)</sup> as well as between SAP ABAP systems and non-SAP ABAP systems.
 
 Remote Function Call (RFC) is the standard SAP interface for communication between SAP systems. RFC calls a function to be executed in a remote system. This is also supported for Non-SAP systems. 
 
@@ -7,9 +7,8 @@ Remote Function Call (RFC) is the standard SAP interface for communication betwe
 
 The Non-SAP System can be the RFC client, the server or both. 
 
-## SAP RFC clients
-SAP RFC clients connects to a SAP system with a username and logon credentials (normally a password). 
-A RFC clients calls **remote enabled ABAP functions** in the SAP system. 
+## SAP RFC Clients
+SAP RFC clients call **remote enabled ABAP functions** in the SAP system by connecting with a username and logon credentials (normally a password). 
 
 Official SAP functions released as remote interfaces are also ofter called BAPIs, however this name is more a reference to the concept behind the API provided by SAP. Technical all BAPIs are also remote enabled functions and there is no difference between customer created remote enabled functions and SAP created interfaces like BAPIs. 
 
@@ -25,7 +24,7 @@ A single SAP system contains multiple data areas (SAP "client") - something like
 To logon to a SAP system from a RFC client you will have to specify following settings: 
 </summary>
 
-- Application Server  
+- **Application Server**  
   - Direct connection to a application server:  
     ASHOST = &lt;HostName&gt;  
     SYSNR = &lt;InstanceNo of ashost&gt;  
@@ -35,7 +34,7 @@ To logon to a SAP system from a RFC client you will have to specify following se
     SYSID = &lt;SAP System ID&gt;  
     GROUP = &lt;Logon Group&gt;  
 
-- Logon credentials  
+- **Logon credentials**    
   USER = &lt;username&gt;  
   PASSWD = &lt;password of user&gt;   
   CLIENT = &lt;SAP client&gt;  
@@ -53,4 +52,4 @@ TODO
 
 ## Footnotes:
 
-<b id="f1">1</b> ABAP is the internal programming language of the "classic" SAP environment. SAP Java system use other communication methods - when talking here about SAP Systems, we only consider SAP ABAP systems.[↩](#a1)
+<b name="f1">1</b> ABAP is the internal programming language of the "classic" SAP environment. SAP Java system use other communication methods - when talking here about SAP Systems, we only consider SAP ABAP systems.[↩](#a1)
