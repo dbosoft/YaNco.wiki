@@ -1,5 +1,5 @@
 
-Communication between applications of different systems in the SAP environment includes connections between SAP ABAP systems as well as between SAP systems and non-SAP systems (ABAP is the internal programming language of the "classic" SAP environment. SAP Java system use other communication methods). 
+Communication between applications of different systems in the SAP environment includes connections between SAP ABAP systems as well as between SAP ABAP systems and non-SAP systems (ABAP is the internal programming language of the "classic" SAP environment. SAP Java system use other communication methods - when talking here about SAP Systems, we only consider SAP ABAP system). 
 
 Remote Function Call (RFC) is the standard SAP interface for communication between SAP systems. RFC calls a function to be executed in a remote system. This is also supported for Non-SAP systems. 
 
