@@ -55,6 +55,6 @@ SAP doesn't allow that their SDKs are distributes by partners or customers. Inst
 YaNco is build in support for only a subset of commands of the RFC SDK. However, that doesn't mean that you cannot use them. You can get a list of all commands and how-to use them from the offical sap documentation: https://support.sap.com/en/product/connectors/nwrfcsdk.html
 
 
-# Footnotes:
+# Footnotes
 
 <b name="f1">1</b> ABAP is the internal programming language of the "classic" SAP environment. SAP Java system use other communication methods - when talking here about SAP Systems, we only consider SAP ABAP systems.[↩](#a1)
