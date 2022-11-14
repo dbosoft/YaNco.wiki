@@ -47,9 +47,14 @@ TODO
 
 # SAP Netweaver RFC SDK
 
-TODO
+The SAP NetWeaver RFC SDK is a high performance C/C++ interface for connecting to SAP systems from release R/3 4.6C up to today's SAP S/4HANA systems. It allows to develop programs that call ABAP functionality (RFC clients) as well as programs that can be called from ABAP (RFC servers).
+As a native library the SDK is available in different platforms builds (for example Windows x86/AMD64, Linux x86/AMD64, etc..).
+
+SAP doesn't allow that their SDKs are distributes by partners or customers. Instead every customer has to license the SDK (the license is included in almost every SAP product) and to download the binaries of the SDK. 
+
+YaNco is build in support for only a subset of commands of the RFC SDK. However, that doesn't mean that you cannot use them. You can get a list of all commands and how-to use them from the offical sap documentation: https://support.sap.com/en/product/connectors/nwrfcsdk.html
 
 
-## Footnotes:
+# Footnotes:
 
 <b name="f1">1</b> ABAP is the internal programming language of the "classic" SAP environment. SAP Java system use other communication methods - when talking here about SAP Systems, we only consider SAP ABAP systems.[↩](#a1)
